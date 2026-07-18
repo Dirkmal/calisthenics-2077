@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#08080a"/>
+  <polygon points="0,0 448,0 512,64 512,512 0,512" fill="#121316" stroke="#2a2c33" stroke-width="4"/>
+  <rect x="0" y="0" width="10" height="512" fill="#fcee0a"/>
+  <text x="256" y="240" font-family="'Chakra Petch', system-ui, sans-serif" font-weight="700" font-size="150" fill="#fcee0a" text-anchor="middle" letter-spacing="4">S</text>
+  <text x="256" y="330" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="44" fill="#f5f6f7" text-anchor="middle" letter-spacing="6">SKILL</text>
+  <text x="256" y="378" font-family="'JetBrains Mono', monospace" font-weight="500" font-size="30" fill="#fcee0a" text-anchor="middle" letter-spacing="10">// OS</text>
+</svg>

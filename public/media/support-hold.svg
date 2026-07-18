@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <style>
+    .floor { stroke: #2A2C33; stroke-width: 2; stroke-dasharray: 4 4; }
+    .arm { stroke: #FCEE0A; stroke-width: 4; stroke-linecap: round; }
+    .body {
+      fill: none;
+      stroke: #05D9E8;
+      stroke-width: 4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      transform-box: view-box;
+      transform-origin: 150px 110px;
+      animation: hold 2.4s ease-in-out infinite;
+    }
+    @keyframes hold {
+      0%, 100% { transform: translateY(0); filter: drop-shadow(0 0 3px rgba(5,217,232,.5)); }
+      50% { transform: translateY(-4px); filter: drop-shadow(0 0 8px rgba(5,217,232,.9)); }
+    }
+  </style>
+  <line class="floor" x1="40" y1="170" x2="260" y2="170" />
+  <line class="arm" x1="110" y1="170" x2="110" y2="120" />
+  <line class="arm" x1="190" y1="170" x2="190" y2="120" />
+  <path class="body" d="M 110 120 L 150 90 L 190 120" />
+</svg>
